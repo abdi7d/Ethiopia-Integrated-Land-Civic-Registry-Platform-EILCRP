@@ -1,0 +1,47 @@
+services:
+  hr-backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: production
+    restart: unless-stopped
+    environment:
+      APP_KEY: ${APP_KEY}
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_URL: https://house-registration.yanoltech.com
+      DB_CONNECTION: mysql
+      DB_HOST: mysql-hack-neural-application-mhksas
+      DB_PORT: "3306"
+      DB_DATABASE: house_registration_prod
+      DB_USERNAME: house_user
+      DB_PASSWORD: ${DB_PASSWORD}
+      REDIS_CLIENT: phpredis
+      REDIS_HOST: redis
+      REDIS_PORT: "6379"
+    depends_on:
+      - redis
+    networks:
+      - default
+      - dokploy-network
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: /api
+    restart: unless-stopped
+    depends_on:
+      - hr-backend
+    environment:
+      BACKEND_HOST: hr-backend
+    networks:
+      - default
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    networks:
+      - default
+networks:
+  dokploy-network:
+    external: true

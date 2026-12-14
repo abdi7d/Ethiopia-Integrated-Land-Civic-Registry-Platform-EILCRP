@@ -1,0 +1,593 @@
+openapi: 3.1.0
+info:
+  title: Jurisdiction Spatial Registry (JSRP) — Published Consumer API & OGC Features
+  version: 1.0.0
+  description: |
+    Canonical, read-only published registry API for administrative jurisdictions, boundaries,
+    deterministic transactional change feed streaming, and OGC API Features Core v1.0 interoperability.
+    
+    ### Integration Principles:
+    - **Identity**: `jurisdiction.public_id` (UUIDv7) is the only durable integration identity.
+    - **Routing & Snapshot Notice**: `full_path_code`, `full_path`, and `path_nodes` represent the current published and effective administrative routing path. These fields are mutable and must not be used as durable integration identifiers. Consumers must use `public_id` as identity and preserve their own historical registration snapshot.
+    - **Data Sanitization**: Excludes all internal integer keys, drafts, pending proposals, citizen PII, and raw database identifiers.
+    - **Change Feed**: Opaque signed-cursor polling stream backed by the transactional `outbox_events` log.
+
+    ### Temporal Policy — DATE Fields
+    Boundary version dates (`effective_date`, `superseded_date`) are stored as `DATE` (YYYY-MM-DD),
+    not `DATETIME`. By system-wide convention these values are interpreted as **00:00:00 UTC** on the
+    named calendar day:
+
+    ```
+    effective_date: "2026-01-15"  → 2026-01-15T00:00:00Z
+    superseded_date: "2026-06-01" → 2026-06-01T00:00:00Z
+    ```
+
+    Hierarchy versions (`JurisdictionHierarchyVersion`) use `DATETIME` fields (`effective_from` /
+    `effective_to`) and therefore support time-of-day temporal resolution. Consumers requiring
+    sub-day legal boundary precision must use a future boundary-version schema revision with
+    `DATETIME` effective fields.
+servers:
+  - url: /api/v1
+    description: Published Registry REST v1 Base URL
+  - url: /ogc
+    description: OGC API Features Base URL
+
+paths:
+  /jurisdictions:
+    get:
+      summary: List Published Jurisdictions
+      description: Retrieve published administrative units with filtering, server-side pagination, and ETag caching.
+      parameters:
+        - name: type
+          in: query
+          description: Filter by dynamic jurisdiction type code or type public ID
+          schema:
+            type: string
+        - name: parent_public_id
+          in: query
+          description: Filter direct children of a parent jurisdiction public UUID
+          schema:
+            type: string
+            format: uuid
+        - name: is_terminal
+          in: query
+          description: Filter terminal jurisdiction units (e.g., blocks/parcels)
+          schema:
+            type: boolean
+        - name: level
+          in: query
+          description: Filter by hierarchy depth level (0 = Country, 1 = Region/Sub-City, etc.)
+          schema:
+            type: integer
+        - name: limit
+          in: query
+          description: Number of items per page (max 200, default 50)
+          schema:
+            type: integer
+            default: 50
+        - name: page
+          in: query
+          description: Page number
+          schema:
+            type: integer
+            default: 1
+      responses:
+        '200':
+          description: Paginated published jurisdiction collection
+          headers:
+            ETag:
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/PublishedJurisdiction'
+        '304':
+          description: Not Modified (matching If-None-Match ETag)
+
+  /jurisdictions/{publicId}:
+    get:
+      summary: Get Canonical Jurisdiction Snapshot
+      description: Retrieve full snapshot of a published jurisdiction by UUIDv7 public ID.
+      parameters:
+        - name: publicId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Canonical jurisdiction snapshot
+          headers:
+            ETag:
+              schema:
+                type: string
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PublishedJurisdiction'
+        '404':
+          description: Published jurisdiction not found
+
+  /jurisdictions/{publicId}/children:
+    get:
+      summary: List Child Jurisdictions
+      parameters:
+        - name: publicId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Immediate published child units
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/PublishedJurisdiction'
+
+  /jurisdictions/{publicId}/ancestors:
+    get:
+      summary: Get Ancestor Chain
+      parameters:
+        - name: publicId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Ordered ancestor chain from root down to node
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/PublishedJurisdiction'
+
+  /jurisdictions/{publicId}/boundary:
+    get:
+      summary: Get Published GeoJSON Boundary
+      description: Returns canonical WGS84 GeoJSON Feature with boundary version metadata.
+      parameters:
+        - name: publicId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: version_id
+          in: query
+          description: Optional historical boundary version public UUID (requires boundaries:history scope)
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: GeoJSON Feature of the boundary
+          content:
+            application/geo+json:
+              schema:
+                $ref: '#/components/schemas/PublishedBoundaryFeature'
+        '404':
+          description: Boundary not found
+
+  /jurisdictions/{publicId}/boundary-versions:
+    get:
+      summary: List Boundary Versions
+      description: Returns immutable audit history of boundary demarcations. Requires boundaries:history scope.
+      parameters:
+        - name: publicId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Boundary version history list
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/BoundaryVersionSummary'
+
+  /jurisdictions/{publicId}/resolve:
+    get:
+      summary: Resolve Historical Jurisdiction State
+      description: Retrieve jurisdiction name, type, and ancestor chain as of an ISO 8601 timestamp.
+      parameters:
+        - name: publicId
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+        - name: as_of
+          in: query
+          required: true
+          description: ISO 8601 timestamp
+          schema:
+            type: string
+            format: date-time
+      responses:
+        '200':
+          description: Historical resolved snapshot
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ResolvedJurisdiction'
+
+  /jurisdictions/resolve-point:
+    post:
+      summary: Spatial Point-in-Polygon Resolution
+      description: Resolve jurisdiction hierarchy and active boundary version containing GPS coordinate.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - longitude
+                - latitude
+              properties:
+                longitude:
+                  type: number
+                  format: double
+                  example: 38.7578
+                latitude:
+                  type: number
+                  format: double
+                  example: 9.0192
+                as_of:
+                  type: string
+                  format: date-time
+                type_public_id:
+                  type: string
+                  format: uuid
+      responses:
+        '200':
+          description: Spatial point-in-polygon match
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  matched:
+                    type: boolean
+                  point:
+                    type: object
+                    properties:
+                      longitude:
+                        type: number
+                      latitude:
+                        type: number
+                  jurisdiction:
+                    $ref: '#/components/schemas/PublishedJurisdiction'
+
+  /jurisdiction-types:
+    get:
+      summary: List Dynamic Jurisdiction Types
+      description: Retrieve active administrative types, levels, and terminal flags.
+      responses:
+        '200':
+          description: Active jurisdiction types
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/JurisdictionType'
+
+  /changes:
+    get:
+      summary: Opaque Cursor Change Feed Stream
+      description: Deterministic, transactional outbox event stream for downstream sync.
+      parameters:
+        - name: cursor
+          in: query
+          description: Signed opaque cursor returned from previous page
+          schema:
+            type: string
+        - name: limit
+          in: query
+          description: Maximum events to return (1-100, default 50)
+          schema:
+            type: integer
+            default: 50
+      responses:
+        '200':
+          description: Change feed event list with next_cursor
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  data:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/ChangeFeedEvent'
+                  pagination:
+                    type: object
+                    properties:
+                      has_more:
+                        type: boolean
+                      next_cursor:
+                        type: string
+                        nullable: true
+                      count:
+                        type: integer
+        '400':
+          description: Invalid or expired cursor (`invalid_cursor`, `cursor_expired`)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  error:
+                    type: string
+                    example: invalid_cursor
+                  message:
+                    type: string
+        '403':
+          description: Cursor client scope mismatch (`cursor_scope_mismatch`)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  error:
+                    type: string
+                    example: cursor_scope_mismatch
+                  message:
+                    type: string
+
+components:
+  schemas:
+    PublishedJurisdiction:
+      type: object
+      properties:
+        public_id:
+          type: string
+          format: uuid
+          description: Authoritative immutable integration identity (UUIDv7).
+        name:
+          type: string
+        code:
+          type: string
+        type:
+          type: object
+          properties:
+            public_id:
+              type: string
+              format: uuid
+            code:
+              type: string
+            name:
+              type: string
+            level:
+              type: integer
+            is_terminal:
+              type: boolean
+        level:
+          type: integer
+        parent_public_id:
+          type: string
+          format: uuid
+          nullable: true
+        full_path:
+          type: string
+          description: Current published administrative routing hierarchy string (e.g. 'Ethiopia → Addis Ababa → Bole'). Mutable.
+        full_path_code:
+          type: string
+          description: Current published administrative routing code (e.g. 'ET-AA-BL'). Mutable; do not use as immutable identifier.
+        path_nodes:
+          type: array
+          description: Current published administrative routing path nodes from root down to node.
+          items:
+            type: object
+            properties:
+              public_id:
+                type: string
+              name:
+                type: string
+              code:
+                type: string
+              type_code:
+                type: string
+              level:
+                type: integer
+        revision:
+          type: integer
+        lifecycle_status:
+          type: string
+          enum: [draft, proposed, approved, published, retired, superseded]
+        active_boundary_version:
+          type: object
+          nullable: true
+          properties:
+            public_id:
+              type: string
+            version_number:
+              type: integer
+            effective_date:
+              type: string
+              format: date
+
+    PublishedBoundaryFeature:
+      type: object
+      properties:
+        type:
+          type: string
+          enum: [Feature]
+        id:
+          type: string
+        geometry:
+          type: object
+        properties:
+          type: object
+          properties:
+            jurisdiction_public_id:
+              type: string
+            boundary_version_id:
+              type: string
+            version_number:
+              type: integer
+            name:
+              type: string
+            code:
+              type: string
+            type_code:
+              type: string
+            level:
+              type: integer
+            effective_date:
+              type: string
+              format: date
+              description: >
+                Legal effective date for this boundary version.
+                Stored as DATE (YYYY-MM-DD). Interpreted as 00:00:00 UTC at the start
+                of the named calendar day. Example: "2026-01-15" means 2026-01-15T00:00:00Z.
+            crs:
+              type: string
+
+    BoundaryVersionSummary:
+      type: object
+      properties:
+        public_id:
+          type: string
+        version_number:
+          type: integer
+        validation_status:
+          type: string
+        effective_date:
+          type: string
+          format: date
+          description: >
+            Legal effective date for this boundary version.
+            Stored as DATE (YYYY-MM-DD). Interpreted as 00:00:00 UTC at the start
+            of the named calendar day. Example: "2026-01-15" means 2026-01-15T00:00:00Z.
+        superseded_date:
+          type: string
+          format: date
+          description: >
+            Date from which this boundary version is no longer the active version.
+            Stored as DATE (YYYY-MM-DD). Interpreted as 00:00:00 UTC (exclusive upper bound).
+            Null means this version is currently active.
+        is_active:
+          type: boolean
+        change_reason:
+          type: string
+
+    ResolvedJurisdiction:
+      type: object
+      properties:
+        public_id:
+          type: string
+        name:
+          type: string
+        code:
+          type: string
+        type_code:
+          type: string
+        level:
+          type: integer
+        full_path:
+          type: string
+        full_path_code:
+          type: string
+        as_of:
+          type: string
+        ancestor_chain:
+          type: array
+          items:
+            type: object
+
+    JurisdictionType:
+      type: object
+      properties:
+        public_id:
+          type: string
+        code:
+          type: string
+        name:
+          type: string
+        level:
+          type: integer
+        is_terminal:
+          type: boolean
+        description:
+          type: string
+          nullable: true
+
+    ChangeFeedEvent:
+      type: object
+      properties:
+        event_id:
+          type: string
+          format: uuid
+        event_type:
+          type: string
+          enum:
+            - jurisdiction.created
+            - jurisdiction.renamed
+            - jurisdiction.reclassified
+            - jurisdiction.reparented
+            - jurisdiction.boundary.published
+            - jurisdiction.boundary.superseded
+            - jurisdiction.merged
+            - jurisdiction.split
+            - jurisdiction.partial_transferred
+            - jurisdiction.retired
+            - jurisdiction.activated
+            - jurisdiction.change_order.published
+        event_version:
+          type: string
+          example: '1.0'
+        jurisdiction_public_id:
+          type: string
+          format: uuid
+        change_order_public_id:
+          type: string
+          format: uuid
+          nullable: true
+        occurred_at:
+          type: string
+          format: date-time
+        published_at:
+          type: string
+          format: date-time
+          nullable: true
+        effective_from:
+          type: string
+          format: date-time
+          nullable: true
+        available_at:
+          type: string
+          format: date-time
+        payload:
+          type: object

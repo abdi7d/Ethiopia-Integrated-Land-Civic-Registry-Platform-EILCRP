@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="flagGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#078930"/>
+      <stop offset="100%" stop-color="#056b26"/>
+    </linearGradient>
+    <linearGradient id="flagYellow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FCDD09"/>
+      <stop offset="100%" stop-color="#e0c406"/>
+    </linearGradient>
+    <linearGradient id="flagRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DA121A"/>
+      <stop offset="100%" stop-color="#b00d14"/>
+    </linearGradient>
+    <linearGradient id="cadastreBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#003049"/>
+      <stop offset="100%" stop-color="#0b1b2b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Sovereign Hexagon Shield (Clean Sharp) -->
+  <polygon points="32,3 60,17 60,47 32,61 4,47 4,17" fill="url(#cadastreBlue)" stroke="#FCDD09" stroke-width="2"/>
+
+  <!-- Federal Tricolor Ribbon Accents -->
+  <path d="M12,20 L52,20" stroke="url(#flagGreen)" stroke-width="2.5" stroke-linecap="square"/>
+  <path d="M12,23 L52,23" stroke="url(#flagYellow)" stroke-width="2" stroke-linecap="square"/>
+  <path d="M12,25.5 L52,25.5" stroke="url(#flagRed)" stroke-width="2.5" stroke-linecap="square"/>
+
+  <!-- Cadastral Grid & Polygon Demarcation Emblem -->
+  <polygon points="32,29 48,37 40,51 24,51 16,37" fill="#0284c7" fill-opacity="0.3" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="3,1.5"/>
+  <circle cx="32" cy="40" r="3" fill="#FCDD09"/>
+  <path d="M32,31 L32,37 M32,43 L32,49 M23,40 L29,40 M35,40 L41,40" stroke="#FCDD09" stroke-width="1.5"/>
+</svg>

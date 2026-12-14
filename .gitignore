@@ -1,0 +1,65 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build Outputs (Frontend/Backend)
+dist/
+dist-ssr/
+build/
+out/
+.vite/
+.next/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# Testing & Coverage
+coverage/
+.nyc_output/
+
+# Database (Local)
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+
+# Local-only development seeders, tests, and source snapshots
+/backend/database/seeders/EnterpriseModuleSeeder.php
+/backend/database/seeders/EeuDemoEnterpriseSeeder.php
+/backend/database/seeders/EeuDemoPropertySeeder.php
+/backend/database/seeders/EthiopiaJurisdictionSeeder.php
+/backend/database/seeders/data/ethiopia_administrative_units.v04.json
+/backend/tests/Feature/EeuDemoEnterpriseSeederTest.php
+
+# IDEs and Editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# AI Tools Data
+.gemini/
+.kiro/
+
+# Docker — Dockerfiles and compose are versioned (used by CI/CD + Dokploy)

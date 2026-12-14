@@ -1,0 +1,32 @@
+{
+  "common": {
+    "welcome": "እንኳን ብድሓን መጻእኩም ናብ ገላን ክፍለ ከተማ",
+    "home": "ቤት",
+    "about": "ብዛዕባ",
+    "administration": "መሪሕነት",
+    "sectors": "ናይ ምምሕዳር ጽላታት",
+    "eServices": "ኢ-አገልግሎታት",
+    "news": "ዜና",
+    "tourism": "ቱሪዝም",
+    "investment": "ኢንቨስትመንት",
+    "contact": "ርክብ",
+    "woredas": "ወረዳታት",
+    "services": "ኣገልግሎታት",
+    "search": "Search...",
+    "login": "Login",
+    "register": "Register",
+    "startService": "Start a Service",
+    "readMore": "Read More",
+    "seeAll": "See All",
+    "latestAnnouncements": "Latest Announcements",
+    "quickAccess": "Quick Access",
+    "mayorMessage": "Mayor's Message",
+    "visionMission": "Vision & Mission"
+  },
+  "hero": {
+    "title": "Smart Living, Better Future",
+    "subtitle": "Discover the digital gateway to Galan Subcity. Access government services, explore our culture, and grow with us.",
+    "cta_primary": "Get Started",
+    "cta_secondary": "Explore Subcity"
+  }
+}

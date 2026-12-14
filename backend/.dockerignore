@@ -1,0 +1,15 @@
+# Runtime directories — created by the container, not needed in image
+storage/framework/testing/
+storage/framework/cache/data/
+storage/logs/
+
+# Dev/test files
+.env
+.env.*
+!.env.example
+node_modules/
+vendor/
+.git/
+*.log
+tests/
+phpunit.xml

@@ -1,0 +1,32 @@
+{
+  "common": {
+    "welcome": "እንኳን ወደ ገላን ከተማ በደህና መጡ",
+    "home": "መነሻ",
+    "about": "ስለ",
+    "administration": "አመራር",
+    "sectors": "የአስተዳደር ዘርፎች",
+    "eServices": "ኢ-አገልግሎቶች",
+    "news": "ዜና",
+    "tourism": "ቱሪዝም",
+    "investment": "ኢንቨስትመንት",
+    "contact": "ግንኙነት",
+    "woredas": "ወረዳዎች",
+    "services": "አገልግሎቶች",
+    "search": "ፈልግ...",
+    "login": "ግባ",
+    "register": "ተመዝገብ",
+    "startService": "አገልግሎት ይጀምሩ",
+    "readMore": "ተጨማሪ ያንብቡ",
+    "seeAll": "ሁሉንም ይመልከቱ",
+    "latestAnnouncements": "የቅርብ ጊዜ ማስታወቂያዎች",
+    "quickAccess": "ፈጣን መዳረሻ",
+    "mayorMessage": "የከንቲባው መልዕክት",
+    "visionMission": "ራዕይ እና ተልዕኮ"
+  },
+  "hero": {
+    "title": "ብልህ አኗኗር፣ የተሻለ የወደፊት",
+    "subtitle": "የገላን ከተማን ዲጂታል መግቢያ ይጎብኙ። የመንግስት አገልግሎቶችን ያግኙ፣ ባህላችንን ያስሱ እና ከእኛ ጋር ያድጉ።",
+    "cta_primary": "ይጀምሩ",
+    "cta_secondary": "ከተማውን ያስሱ"
+  }
+}

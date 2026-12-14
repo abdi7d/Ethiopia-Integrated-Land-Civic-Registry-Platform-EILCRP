@@ -1,0 +1,116 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# House Registration – Docker Compose (full stack, local/dev)
+#
+# Services:
+#   frontend – Vite/React SPA (Nginx)          → :3000
+#   backend  – Laravel (PHP-FPM + Nginx)       → :8500
+#   db       – MySQL 8                         → :3308 (host-only)
+#
+# Quick start:
+#   docker compose up -d --build
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+
+  # ── Frontend (React SPA + Nginx, proxies /api → backend) ────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:-/api}
+    container_name: hrs_frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-3000}:80"
+    environment:
+      BACKEND_HOST: backend
+    depends_on:
+      backend:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - hrs
+
+  # ── Backend (Laravel PHP-FPM + Nginx + Queue Worker) ────────────────────────
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+      target: production
+    container_name: hrs_backend
+    restart: unless-stopped
+    ports:
+      - "${BACKEND_PORT:-8500}:80"
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_DATABASE: "${DB_DATABASE:-house_registration}"
+      DB_USERNAME: "${DB_USERNAME:-hrs}"
+      DB_PASSWORD: "${DB_PASSWORD:-secret}"
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_URL: "http://localhost:${FRONTEND_PORT:-3000}"
+      RUN_MIGRATIONS: "true"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://127.0.0.1/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 60s
+    volumes:
+      - backend_storage:/var/www/html/storage/app
+      - backend_logs:/var/log
+    networks:
+      - hrs
+
+  # ── MySQL 8 ──────────────────────────────────────────────────────────────────
+  db:
+    image: mysql:8.0
+    container_name: hrs_db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: "${DB_ROOT_PASSWORD:-secret}"
+      MYSQL_DATABASE: "${DB_DATABASE:-house_registration}"
+      MYSQL_USER: "${DB_USERNAME:-hrs}"
+      MYSQL_PASSWORD: "${DB_PASSWORD:-secret}"
+    ports:
+      - "${DB_PORT_HOST:-3308}:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "mysqladmin",
+          "ping",
+          "-h",
+          "127.0.0.1",
+          "-u",
+          "root",
+          "--password=${DB_ROOT_PASSWORD:-secret}",
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+    networks:
+      - hrs
+
+# ── Volumes ───────────────────────────────────────────────────────────────────
+volumes:
+  db_data:
+  backend_storage:
+  backend_logs:
+
+networks:
+  hrs:
+    driver: bridge

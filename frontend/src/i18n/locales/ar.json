@@ -1,0 +1,32 @@
+{
+  "common": {
+    "welcome": "مرحباً بكم في مدينة جالان الفرعية",
+    "home": "الرئيسية",
+    "about": "حول",
+    "administration": "القيادة",
+    "sectors": "قطاعات إدارية",
+    "eServices": "الخدمات الإلكترونية",
+    "news": "أخبار",
+    "tourism": "سياحة",
+    "investment": "استثمار",
+    "contact": "اتصال",
+    "woredas": "المناطق",
+    "services": "الخدمات",
+    "search": "Search...",
+    "login": "Login",
+    "register": "Register",
+    "startService": "Start a Service",
+    "readMore": "Read More",
+    "seeAll": "See All",
+    "latestAnnouncements": "Latest Announcements",
+    "quickAccess": "Quick Access",
+    "mayorMessage": "Mayor's Message",
+    "visionMission": "Vision & Mission"
+  },
+  "hero": {
+    "title": "Smart Living, Better Future",
+    "subtitle": "Discover the digital gateway to Galan Subcity. Access government services, explore our culture, and grow with us.",
+    "cta_primary": "Get Started",
+    "cta_secondary": "Explore Subcity"
+  }
+}

@@ -1,0 +1,6 @@
+# ==============================================================================
+# LARAVEL CRON TASK SCHEDULER
+# Edit server crontab via: sudo crontab -u www-data -e
+# ==============================================================================
+
+* * * * * cd /var/www/house-registration-system/backend && php artisan schedule:run >> /dev/null 2>&1

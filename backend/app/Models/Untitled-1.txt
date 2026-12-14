@@ -1,0 +1,597 @@
+[Skip to content](https://github.com/National-ID-Program-Ethiopia/oidc-test-app#start-of-content)
+
+## Navigation Menu
+
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FNational-ID-Program-Ethiopia%2Foidc-test-app)
+- PlatformAI CODE CREATION[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)[GitHub Copilot appDirect agents from issue to merge](https://github.com/features/ai/github-app)[MCP RegistryIntegrate external tools](https://github.com/mcp)DEVELOPER WORKFLOWS[ActionsAutomate any workflow](https://github.com/features/actions)[CodespacesInstant dev environments](https://github.com/features/codespaces)[IssuesPlan and track work](https://github.com/features/issues)[Code ReviewManage code changes](https://github.com/features/code-review)[Code QualityEnforce quality at merge](https://github.com/features/code-quality)APPLICATION SECURITY[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)EXPLORE[Why GitHub](https://github.com/why-github)[Documentation](https://docs.github.com)[Blog](https://github.blog)[Changelog](https://github.blog/changelog)[Marketplace](https://github.com/marketplace)[View all features](https://github.com/features)
+- AI CODE CREATION[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)[GitHub Copilot appDirect agents from issue to merge](https://github.com/features/ai/github-app)[MCP RegistryIntegrate external tools](https://github.com/mcp)
+- [GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+- [GitHub Copilot appDirect agents from issue to merge](https://github.com/features/ai/github-app)
+- [MCP RegistryIntegrate external tools](https://github.com/mcp)
+- DEVELOPER WORKFLOWS[ActionsAutomate any workflow](https://github.com/features/actions)[CodespacesInstant dev environments](https://github.com/features/codespaces)[IssuesPlan and track work](https://github.com/features/issues)[Code ReviewManage code changes](https://github.com/features/code-review)[Code QualityEnforce quality at merge](https://github.com/features/code-quality)
+- [ActionsAutomate any workflow](https://github.com/features/actions)
+- [CodespacesInstant dev environments](https://github.com/features/codespaces)
+- [IssuesPlan and track work](https://github.com/features/issues)
+- [Code ReviewManage code changes](https://github.com/features/code-review)
+- [Code QualityEnforce quality at merge](https://github.com/features/code-quality)
+- APPLICATION SECURITY[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- [GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+- [Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+- [Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- EXPLORE[Why GitHub](https://github.com/why-github)[Documentation](https://docs.github.com)[Blog](https://github.blog)[Changelog](https://github.blog/changelog)[Marketplace](https://github.com/marketplace)
+- [Why GitHub](https://github.com/why-github)
+- [Documentation](https://docs.github.com)
+- [Blog](https://github.blog)
+- [Changelog](https://github.blog/changelog)
+- [Marketplace](https://github.com/marketplace)
+
+## Navigation Menu
+
+- SolutionsBY COMPANY SIZE[Enterprises](https://github.com/enterprise)[Small and medium teams](https://github.com/team)[Startups](https://github.com/enterprise/startups)[Nonprofits](https://github.com/solutions/industry/nonprofits)BY USE CASE[App Modernization](https://github.com/solutions/use-case/app-modernization)[DevSecOps](https://github.com/solutions/use-case/devsecops)[DevOps](https://github.com/solutions/use-case/devops)[CI/CD](https://github.com/solutions/use-case/ci-cd)[View all use cases](https://github.com/solutions/use-case)BY INDUSTRY[Healthcare](https://github.com/solutions/industry/healthcare)[Financial services](https://github.com/solutions/industry/financial-services)[Manufacturing](https://github.com/solutions/industry/manufacturing)[Government](https://github.com/solutions/industry/government)[View all industries](https://github.com/solutions/industry)[View all solutions](https://github.com/solutions)
+- BY COMPANY SIZE[Enterprises](https://github.com/enterprise)[Small and medium teams](https://github.com/team)[Startups](https://github.com/enterprise/startups)[Nonprofits](https://github.com/solutions/industry/nonprofits)
+- [Enterprises](https://github.com/enterprise)
+- [Small and medium teams](https://github.com/team)
+- [Startups](https://github.com/enterprise/startups)
+- [Nonprofits](https://github.com/solutions/industry/nonprofits)
+- BY USE CASE[App Modernization](https://github.com/solutions/use-case/app-modernization)[DevSecOps](https://github.com/solutions/use-case/devsecops)[DevOps](https://github.com/solutions/use-case/devops)[CI/CD](https://github.com/solutions/use-case/ci-cd)[View all use cases](https://github.com/solutions/use-case)
+- [App Modernization](https://github.com/solutions/use-case/app-modernization)
+- [DevSecOps](https://github.com/solutions/use-case/devsecops)
+- [DevOps](https://github.com/solutions/use-case/devops)
+- [CI/CD](https://github.com/solutions/use-case/ci-cd)
+- [View all use cases](https://github.com/solutions/use-case)
+- BY INDUSTRY[Healthcare](https://github.com/solutions/industry/healthcare)[Financial services](https://github.com/solutions/industry/financial-services)[Manufacturing](https://github.com/solutions/industry/manufacturing)[Government](https://github.com/solutions/industry/government)[View all industries](https://github.com/solutions/industry)
+- [Healthcare](https://github.com/solutions/industry/healthcare)
+- [Financial services](https://github.com/solutions/industry/financial-services)
+- [Manufacturing](https://github.com/solutions/industry/manufacturing)
+- [Government](https://github.com/solutions/industry/government)
+- [View all industries](https://github.com/solutions/industry)
+- ResourcesEXPLORE BY TOPIC[AI](https://github.com/resources/articles?topic=ai)[Software Development](https://github.com/resources/articles?topic=software-development)[DevOps](https://github.com/resources/articles?topic=devops)[Security](https://github.com/resources/articles?topic=security)[View all topics](https://github.com/resources/articles)EXPLORE BY TYPE[Customer stories](https://github.com/customer-stories)[Events & webinars](https://github.com/resources/events)[Ebooks & reports](https://github.com/resources/whitepapers)[Business insights](https://github.com/solutions/executive-insights)[GitHub Skills](https://skills.github.com)SUPPORT & SERVICES[Documentation](https://docs.github.com)[Customer support](https://support.github.com)[Community forum](https://github.com/orgs/community/discussions)[Trust center](https://github.com/trust-center)[Partners](https://github.com/partners)[View all resources](https://github.com/resources)
+- EXPLORE BY TOPIC[AI](https://github.com/resources/articles?topic=ai)[Software Development](https://github.com/resources/articles?topic=software-development)[DevOps](https://github.com/resources/articles?topic=devops)[Security](https://github.com/resources/articles?topic=security)[View all topics](https://github.com/resources/articles)
+- [AI](https://github.com/resources/articles?topic=ai)
+- [Software Development](https://github.com/resources/articles?topic=software-development)
+- [DevOps](https://github.com/resources/articles?topic=devops)
+- [Security](https://github.com/resources/articles?topic=security)
+- [View all topics](https://github.com/resources/articles)
+
+## Navigation Menu
+
+- EXPLORE BY TYPE[Customer stories](https://github.com/customer-stories)[Events & webinars](https://github.com/resources/events)[Ebooks & reports](https://github.com/resources/whitepapers)[Business insights](https://github.com/solutions/executive-insights)[GitHub Skills](https://skills.github.com)
+- [Customer stories](https://github.com/customer-stories)
+- [Events & webinars](https://github.com/resources/events)
+- [Ebooks & reports](https://github.com/resources/whitepapers)
+- [Business insights](https://github.com/solutions/executive-insights)
+- [GitHub Skills](https://skills.github.com)
+- SUPPORT & SERVICES[Documentation](https://docs.github.com)[Customer support](https://support.github.com)[Community forum](https://github.com/orgs/community/discussions)[Trust center](https://github.com/trust-center)[Partners](https://github.com/partners)
+- [Documentation](https://docs.github.com)
+- [Customer support](https://support.github.com)
+- [Community forum](https://github.com/orgs/community/discussions)
+- [Trust center](https://github.com/trust-center)
+- [Partners](https://github.com/partners)
+- Open SourceCOMMUNITY[GitHub SponsorsFund open source developers](https://github.com/open-source/sponsors)PROGRAMS[Security Lab](https://securitylab.github.com)[Maintainer Community](https://maintainers.github.com)[Accelerator](https://github.com/open-source/accelerator)[GitHub Stars](https://stars.github.com)[Archive Program](https://archiveprogram.github.com)REPOSITORIES[Topics](https://github.com/topics)[Trending](https://github.com/trending)[Collections](https://github.com/collections)
+- COMMUNITY[GitHub SponsorsFund open source developers](https://github.com/open-source/sponsors)
+- [GitHub SponsorsFund open source developers](https://github.com/open-source/sponsors)
+- PROGRAMS[Security Lab](https://securitylab.github.com)[Maintainer Community](https://maintainers.github.com)[Accelerator](https://github.com/open-source/accelerator)[GitHub Stars](https://stars.github.com)[Archive Program](https://archiveprogram.github.com)
+- [Security Lab](https://securitylab.github.com)
+- [Maintainer Community](https://maintainers.github.com)
+- [Accelerator](https://github.com/open-source/accelerator)
+- [GitHub Stars](https://stars.github.com)
+- [Archive Program](https://archiveprogram.github.com)
+- REPOSITORIES[Topics](https://github.com/topics)[Trending](https://github.com/trending)[Collections](https://github.com/collections)
+- [Topics](https://github.com/topics)
+- [Trending](https://github.com/trending)
+- [Collections](https://github.com/collections)
+- EnterpriseENTERPRISE SOLUTIONS[Enterprise platformAI-powered developer platform](https://github.com/enterprise)AVAILABLE ADD-ONS[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)[Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+- ENTERPRISE SOLUTIONS[Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- [Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- AVAILABLE ADD-ONS[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)[Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+- [GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+- [Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+- [Pricing](https://github.com/pricing)
+- AI CODE CREATION[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)[GitHub Copilot appDirect agents from issue to merge](https://github.com/features/ai/github-app)[MCP RegistryIntegrate external tools](https://github.com/mcp)
+- [GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+- [GitHub Copilot appDirect agents from issue to merge](https://github.com/features/ai/github-app)
+- [MCP RegistryIntegrate external tools](https://github.com/mcp)
+
+## Navigation Menu
+
+- DEVELOPER WORKFLOWS[ActionsAutomate any workflow](https://github.com/features/actions)[CodespacesInstant dev environments](https://github.com/features/codespaces)[IssuesPlan and track work](https://github.com/features/issues)[Code ReviewManage code changes](https://github.com/features/code-review)[Code QualityEnforce quality at merge](https://github.com/features/code-quality)
+- [ActionsAutomate any workflow](https://github.com/features/actions)
+- [CodespacesInstant dev environments](https://github.com/features/codespaces)
+- [IssuesPlan and track work](https://github.com/features/issues)
+- [Code ReviewManage code changes](https://github.com/features/code-review)
+- [Code QualityEnforce quality at merge](https://github.com/features/code-quality)
+- APPLICATION SECURITY[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- [GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+- [Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+- [Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- EXPLORE[Why GitHub](https://github.com/why-github)[Documentation](https://docs.github.com)[Blog](https://github.blog)[Changelog](https://github.blog/changelog)[Marketplace](https://github.com/marketplace)
+- [Why GitHub](https://github.com/why-github)
+- [Documentation](https://docs.github.com)
+- [Blog](https://github.blog)
+- [Changelog](https://github.blog/changelog)
+- [Marketplace](https://github.com/marketplace)
+- [GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+- [GitHub Copilot appDirect agents from issue to merge](https://github.com/features/ai/github-app)
+- [MCP RegistryIntegrate external tools](https://github.com/mcp)
+[GitHub CopilotWrite better code with AI](https://github.com/features/copilot)
+[GitHub Copilot appDirect agents from issue to merge](https://github.com/features/ai/github-app)
+[MCP RegistryIntegrate external tools](https://github.com/mcp)
+- [ActionsAutomate any workflow](https://github.com/features/actions)
+- [CodespacesInstant dev environments](https://github.com/features/codespaces)
+- [IssuesPlan and track work](https://github.com/features/issues)
+- [Code ReviewManage code changes](https://github.com/features/code-review)
+- [Code QualityEnforce quality at merge](https://github.com/features/code-quality)
+[ActionsAutomate any workflow](https://github.com/features/actions)
+[CodespacesInstant dev environments](https://github.com/features/codespaces)
+[IssuesPlan and track work](https://github.com/features/issues)
+[Code ReviewManage code changes](https://github.com/features/code-review)
+[Code QualityEnforce quality at merge](https://github.com/features/code-quality)
+- [GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+- [Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+- [Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+[GitHub Advanced SecurityFind and fix vulnerabilities](https://github.com/security/advanced-security)
+[Code securitySecure your code as you build](https://github.com/security/advanced-security/code-security)
+[Secret protectionStop leaks before they start](https://github.com/security/advanced-security/secret-protection)
+- [Why GitHub](https://github.com/why-github)
+- [Documentation](https://docs.github.com)
+- [Blog](https://github.blog)
+- [Changelog](https://github.blog/changelog)
+- [Marketplace](https://github.com/marketplace)
+[Why GitHub](https://github.com/why-github)
+[Documentation](https://docs.github.com)
+[Blog](https://github.blog)
+[Changelog](https://github.blog/changelog)
+[Marketplace](https://github.com/marketplace)
+[View all features](https://github.com/features)
+- BY COMPANY SIZE[Enterprises](https://github.com/enterprise)[Small and medium teams](https://github.com/team)[Startups](https://github.com/enterprise/startups)[Nonprofits](https://github.com/solutions/industry/nonprofits)
+- [Enterprises](https://github.com/enterprise)
+- [Small and medium teams](https://github.com/team)
+
+## Navigation Menu
+
+- [Startups](https://github.com/enterprise/startups)
+- [Nonprofits](https://github.com/solutions/industry/nonprofits)
+- BY USE CASE[App Modernization](https://github.com/solutions/use-case/app-modernization)[DevSecOps](https://github.com/solutions/use-case/devsecops)[DevOps](https://github.com/solutions/use-case/devops)[CI/CD](https://github.com/solutions/use-case/ci-cd)[View all use cases](https://github.com/solutions/use-case)
+- [App Modernization](https://github.com/solutions/use-case/app-modernization)
+- [DevSecOps](https://github.com/solutions/use-case/devsecops)
+- [DevOps](https://github.com/solutions/use-case/devops)
+- [CI/CD](https://github.com/solutions/use-case/ci-cd)
+- [View all use cases](https://github.com/solutions/use-case)
+- BY INDUSTRY[Healthcare](https://github.com/solutions/industry/healthcare)[Financial services](https://github.com/solutions/industry/financial-services)[Manufacturing](https://github.com/solutions/industry/manufacturing)[Government](https://github.com/solutions/industry/government)[View all industries](https://github.com/solutions/industry)
+- [Healthcare](https://github.com/solutions/industry/healthcare)
+- [Financial services](https://github.com/solutions/industry/financial-services)
+- [Manufacturing](https://github.com/solutions/industry/manufacturing)
+- [Government](https://github.com/solutions/industry/government)
+- [View all industries](https://github.com/solutions/industry)
+- [Enterprises](https://github.com/enterprise)
+- [Small and medium teams](https://github.com/team)
+- [Startups](https://github.com/enterprise/startups)
+- [Nonprofits](https://github.com/solutions/industry/nonprofits)
+[Enterprises](https://github.com/enterprise)
+[Small and medium teams](https://github.com/team)
+[Startups](https://github.com/enterprise/startups)
+[Nonprofits](https://github.com/solutions/industry/nonprofits)
+- [App Modernization](https://github.com/solutions/use-case/app-modernization)
+- [DevSecOps](https://github.com/solutions/use-case/devsecops)
+- [DevOps](https://github.com/solutions/use-case/devops)
+- [CI/CD](https://github.com/solutions/use-case/ci-cd)
+- [View all use cases](https://github.com/solutions/use-case)
+[App Modernization](https://github.com/solutions/use-case/app-modernization)
+[DevSecOps](https://github.com/solutions/use-case/devsecops)
+[DevOps](https://github.com/solutions/use-case/devops)
+[CI/CD](https://github.com/solutions/use-case/ci-cd)
+[View all use cases](https://github.com/solutions/use-case)
+- [Healthcare](https://github.com/solutions/industry/healthcare)
+- [Financial services](https://github.com/solutions/industry/financial-services)
+- [Manufacturing](https://github.com/solutions/industry/manufacturing)
+- [Government](https://github.com/solutions/industry/government)
+- [View all industries](https://github.com/solutions/industry)
+[Healthcare](https://github.com/solutions/industry/healthcare)
+[Financial services](https://github.com/solutions/industry/financial-services)
+[Manufacturing](https://github.com/solutions/industry/manufacturing)
+[Government](https://github.com/solutions/industry/government)
+[View all industries](https://github.com/solutions/industry)
+[View all solutions](https://github.com/solutions)
+- EXPLORE BY TOPIC[AI](https://github.com/resources/articles?topic=ai)[Software Development](https://github.com/resources/articles?topic=software-development)[DevOps](https://github.com/resources/articles?topic=devops)[Security](https://github.com/resources/articles?topic=security)[View all topics](https://github.com/resources/articles)
+- [AI](https://github.com/resources/articles?topic=ai)
+- [Software Development](https://github.com/resources/articles?topic=software-development)
+- [DevOps](https://github.com/resources/articles?topic=devops)
+- [Security](https://github.com/resources/articles?topic=security)
+- [View all topics](https://github.com/resources/articles)
+- EXPLORE BY TYPE[Customer stories](https://github.com/customer-stories)[Events & webinars](https://github.com/resources/events)[Ebooks & reports](https://github.com/resources/whitepapers)[Business insights](https://github.com/solutions/executive-insights)[GitHub Skills](https://skills.github.com)
+- [Customer stories](https://github.com/customer-stories)
+- [Events & webinars](https://github.com/resources/events)
+- [Ebooks & reports](https://github.com/resources/whitepapers)
+- [Business insights](https://github.com/solutions/executive-insights)
+- [GitHub Skills](https://skills.github.com)
+
+## Navigation Menu
+
+- SUPPORT & SERVICES[Documentation](https://docs.github.com)[Customer support](https://support.github.com)[Community forum](https://github.com/orgs/community/discussions)[Trust center](https://github.com/trust-center)[Partners](https://github.com/partners)
+- [Documentation](https://docs.github.com)
+- [Customer support](https://support.github.com)
+- [Community forum](https://github.com/orgs/community/discussions)
+- [Trust center](https://github.com/trust-center)
+- [Partners](https://github.com/partners)
+- [AI](https://github.com/resources/articles?topic=ai)
+- [Software Development](https://github.com/resources/articles?topic=software-development)
+- [DevOps](https://github.com/resources/articles?topic=devops)
+- [Security](https://github.com/resources/articles?topic=security)
+- [View all topics](https://github.com/resources/articles)
+[AI](https://github.com/resources/articles?topic=ai)
+[Software Development](https://github.com/resources/articles?topic=software-development)
+[DevOps](https://github.com/resources/articles?topic=devops)
+[Security](https://github.com/resources/articles?topic=security)
+[View all topics](https://github.com/resources/articles)
+- [Customer stories](https://github.com/customer-stories)
+- [Events & webinars](https://github.com/resources/events)
+- [Ebooks & reports](https://github.com/resources/whitepapers)
+- [Business insights](https://github.com/solutions/executive-insights)
+- [GitHub Skills](https://skills.github.com)
+[Customer stories](https://github.com/customer-stories)
+[Events & webinars](https://github.com/resources/events)
+[Ebooks & reports](https://github.com/resources/whitepapers)
+[Business insights](https://github.com/solutions/executive-insights)
+[GitHub Skills](https://skills.github.com)
+- [Documentation](https://docs.github.com)
+- [Customer support](https://support.github.com)
+- [Community forum](https://github.com/orgs/community/discussions)
+- [Trust center](https://github.com/trust-center)
+- [Partners](https://github.com/partners)
+[Documentation](https://docs.github.com)
+[Customer support](https://support.github.com)
+[Community forum](https://github.com/orgs/community/discussions)
+[Trust center](https://github.com/trust-center)
+[Partners](https://github.com/partners)
+[View all resources](https://github.com/resources)
+- COMMUNITY[GitHub SponsorsFund open source developers](https://github.com/open-source/sponsors)
+- [GitHub SponsorsFund open source developers](https://github.com/open-source/sponsors)
+- PROGRAMS[Security Lab](https://securitylab.github.com)[Maintainer Community](https://maintainers.github.com)[Accelerator](https://github.com/open-source/accelerator)[GitHub Stars](https://stars.github.com)[Archive Program](https://archiveprogram.github.com)
+- [Security Lab](https://securitylab.github.com)
+- [Maintainer Community](https://maintainers.github.com)
+- [Accelerator](https://github.com/open-source/accelerator)
+- [GitHub Stars](https://stars.github.com)
+- [Archive Program](https://archiveprogram.github.com)
+- REPOSITORIES[Topics](https://github.com/topics)[Trending](https://github.com/trending)[Collections](https://github.com/collections)
+- [Topics](https://github.com/topics)
+- [Trending](https://github.com/trending)
+- [Collections](https://github.com/collections)
+- [GitHub SponsorsFund open source developers](https://github.com/open-source/sponsors)
+[GitHub SponsorsFund open source developers](https://github.com/open-source/sponsors)
+- [Security Lab](https://securitylab.github.com)
+- [Maintainer Community](https://maintainers.github.com)
+- [Accelerator](https://github.com/open-source/accelerator)
+- [GitHub Stars](https://stars.github.com)
+- [Archive Program](https://archiveprogram.github.com)
+[Security Lab](https://securitylab.github.com)
+[Maintainer Community](https://maintainers.github.com)
+[Accelerator](https://github.com/open-source/accelerator)
+[GitHub Stars](https://stars.github.com)
+[Archive Program](https://archiveprogram.github.com)
+- [Topics](https://github.com/topics)
+- [Trending](https://github.com/trending)
+- [Collections](https://github.com/collections)
+[Topics](https://github.com/topics)
+[Trending](https://github.com/trending)
+[Collections](https://github.com/collections)
+- ENTERPRISE SOLUTIONS[Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- [Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+
+## Navigation Menu
+
+- AVAILABLE ADD-ONS[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)[Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+- [GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+- [Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+- [Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+[Enterprise platformAI-powered developer platform](https://github.com/enterprise)
+- [GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+- [Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+- [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+[GitHub Advanced SecurityEnterprise-grade security features](https://github.com/security/advanced-security)
+[Copilot for BusinessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+[Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+[Pricing](https://github.com/pricing)
+[Sign in](https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2FNational-ID-Program-Ethiopia%2Foidc-test-app)
+[Sign up](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=National-ID-Program-Ethiopia%2Foidc-test-app)
+[Reload](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+[Reload](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+[Reload](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+
+### Uh oh!
+
+There was an error while loading. [Please reload this page](https://github.com/National-ID-Program-Ethiopia/oidc-test-app).
+[National-ID-Program-Ethiopia](https://github.com/National-ID-Program-Ethiopia)
+[oidc-test-app](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+- 
+            [Notifications](https://github.com/login?return_to=%2FNational-ID-Program-Ethiopia%2Foidc-test-app)    You must be signed in to change notification settings
+
+
+- 
+          [Fork
+    5](https://github.com/login?return_to=%2FNational-ID-Program-Ethiopia%2Foidc-test-app)
+
+- 
+
+        [Star
+          16](https://github.com/login?return_to=%2FNational-ID-Program-Ethiopia%2Foidc-test-app)
+
+[Notifications](https://github.com/login?return_to=%2FNational-ID-Program-Ethiopia%2Foidc-test-app)
+[Fork
+    5](https://github.com/login?return_to=%2FNational-ID-Program-Ethiopia%2Foidc-test-app)
+[Star
+          16](https://github.com/login?return_to=%2FNational-ID-Program-Ethiopia%2Foidc-test-app)
+- 
+  [Code](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+- 
+  [Issues
+          0](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/issues)
+- 
+  [Pull requests
+          1](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/pulls)
+- 
+  [Actions](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/actions)
+- 
+  [Projects](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/projects)
+- 
+  [Security and quality
+          0](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/security)
+- 
+  [Insights](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/pulse)
+[Code](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+[Issues
+          0](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/issues)
+[Pull requests
+          1](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/pulls)
+[Actions](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/actions)
+[Projects](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/projects)
+[Security and quality
+          0](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/security)
+[Insights](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/pulse)
+- 
+
+
+    [Code](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+
+
+- 
+
+
+    [Issues](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/issues)
+
+
+- 
+
+
+    [Pull requests](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/pulls)
+
+
+- 
+
+
+    [Actions](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/actions)
+
+
+- 
+
+
+    [Projects](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/projects)
+
+
+- 
+
+
+    [Security and quality](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/security)
+
+
+- 
+
+
+    [Insights](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/pulse)
+
+
+[Code](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+[Issues](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/issues)
+[Pull requests](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/pulls)
+[Actions](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/actions)
+[Projects](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/projects)
+[Security and quality](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/security)
+[Insights](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/pulse)
+[Branches](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/branches)
+[Tags](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/tags)
+
+## History
+[11 Commits](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/commits/master/)
+
+## Folders and files
+[client](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/tree/master/client)
+[client](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/tree/master/client)
+[server](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/tree/master/server)
+[server](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/tree/master/server)
+[.gitignore](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/blob/master/.gitignore)
+[.gitignore](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/blob/master/.gitignore)
+[README.md](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/blob/master/README.md)
+[README.md](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/blob/master/README.md)
+[package-lock.json](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/blob/master/package-lock.json)
+[package-lock.json](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/blob/master/package-lock.json)
+[package.json](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/blob/master/package.json)
+[package.json](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/blob/master/package.json)
+
+## Repository files navigation
+- 
+- [README](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+[README](https://github.com/National-ID-Program-Ethiopia/oidc-test-app)
+
+# VeriFayda OIDC Integration App
+
+This is a full-stack proof-of-concept application demonstrating OIDC (OpenID Connect) authentication flow using:
+- A React frontend (client/)
+- A Node.js + Express backend (server/)
+
+```
+client/
+```
+
+
+```
+server/
+```
+
+It simulates how an app like VeriFayda integrates with an external identity provider (e.g., MOSIP eSignet) to authenticate users and fetch their verified user information.
+
+## What is VeriFayda 2.0?
+VeriFayda 2.0 using eSignet integration enables relying parties to authenticate users and securely share user information using OpenID Connect (OIDC). VeriFayda verifies users’ identities through secure protocols such as OIDC and provides services such as:
+- User authentication
+- Verified identity fetching
+- Digital onboarding for relying parties
+This app is a sample implementation of VeriFayda 2.0’s RP integration flow.
+
+## Folder Structure
+```
+oidc-test-app/ ├── client/ # React frontend │ ├── public/ # Static assets │ ├── src/ # React components, pages, hooks, etc. │ ├── .env # Frontend environment variables (REACT_APP_*) │ └── package.json # React app configuration and dependencies │ ├── server/ # Node.js + Express backend │ ├── routes/ # Route handlers (e.g., /api/token, /api/userinfo) │ ├── utils/ # Utility functions (e.g., signed JWT generator) │ ├── .env # Backend environment variables │ └── server.js # Main Express server entry point │ ├── package.json # Root-level scripts for dev (concurrently) └── README.md # Project documentation
+```
+
+
+```
+oidc-test-app/ ├── client/ # React frontend │ ├── public/ # Static assets │ ├── src/ # React components, pages, hooks, etc. │ ├── .env # Frontend environment variables (REACT_APP_*) │ └── package.json # React app configuration and dependencies │ ├── server/ # Node.js + Express backend │ ├── routes/ # Route handlers (e.g., /api/token, /api/userinfo) │ ├── utils/ # Utility functions (e.g., signed JWT generator) │ ├── .env # Backend environment variables │ └── server.js # Main Express server entry point │ ├── package.json # Root-level scripts for dev (concurrently) └── README.md # Project documentation
+```
+
+### 1. Clone the repo
+```
+git clone https://github.com/National-ID-Program-Ethiopia/oidc-test-app.git cd test-oidc-app
+```
+
+### 2. Setup Environment Files
+```
+server/.env CLIENT_ID=oidc_client_id TOKEN_ENDPOINT=https://example.com/oidc/token USERINFO_ENDPOINT=https://example.com/oidc/userinfo REDIRECT_URI=http://localhost:3000/callback CLIENT_ASSERTION_TYPE=urn:ietf:params:oauth:client-assertion-type:jwt-bearer PRIVATE_KEY_BASE64=base64_encoded_jwk
+```
+
+
+```
+server/.env CLIENT_ID=oidc_client_id TOKEN_ENDPOINT=https://example.com/oidc/token USERINFO_ENDPOINT=https://example.com/oidc/userinfo REDIRECT_URI=http://localhost:3000/callback CLIENT_ASSERTION_TYPE=urn:ietf:params:oauth:client-assertion-type:jwt-bearer PRIVATE_KEY_BASE64=base64_encoded_jwk
+```
+
+
+```
+client/.env REACT_APP_CLIENT_ID=oidc_client_id REACT_APP_REDIRECT_URI=http://localhost:3000/callback
+```
+
+
+```
+client/.env REACT_APP_CLIENT_ID=oidc_client_id REACT_APP_REDIRECT_URI=http://localhost:3000/callback
+```
+
+### 3. Install All Dependencies
+From the root directory:
+
+```
+npm install npm install --prefix client npm install --prefix server
+```
+
+
+```
+npm install npm install --prefix client npm install --prefix server
+```
+
+### 4. Run Both Frontend and Backend Concurrently
+```
+npm run dev
+```
+
+
+```
+npm run dev
+```
+
+This runs:
+React client on [http://localhost:3000](http://localhost:3000)
+Express server on [http://localhost:5000](http://localhost:5000)
+React frontend will proxy all /api/* requests to the backend using the proxy setting.
+
+## To test the flow:
+1. 
+Visit: [http://localhost:3000](http://localhost:3000)
+
+2. 
+Complete the OIDC auth flow and consent
+
+3. 
+The app exchanges the code for a token via /api/token
+
+4. 
+Then it fetches userinfo via /api/userinfo
+
+5. 
+Result is displayed in the app UI
+
+Visit: [http://localhost:3000](http://localhost:3000)
+Complete the OIDC auth flow and consent
+The app exchanges the code for a token via /api/token
+Then it fetches userinfo via /api/userinfo
+Result is displayed in the app UI
+
+## 🧑‍💻👩‍💻 Contributing
+PRs and suggestions welcome! For improvements, please, open an issue or contact us.
+
+## About
+[id.gov.et](https://id.gov.et)
+
+### Topics
+[oauth2](https://github.com/topics/oauth2)
+[odic](https://github.com/topics/odic)
+[verifayda](https://github.com/topics/verifayda)
+
+### Resources
+[Readme](https://github.com/National-ID-Program-Ethiopia/oidc-test-app#readme-ov-file)
+[Activity](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/activity)
+[Custom properties](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/custom-properties)
+
+### Forks
+[5 forks](https://github.com/National-ID-Program-Ethiopia/oidc-test-app/forks)
+[Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2FNational-ID-Program-Ethiopia%2Foidc-test-app&report=National-ID-Program-Ethiopia+%28user%29)
+
+### Footer navigation
+
+- 
+            [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- 
+            [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- 
+            [Security](https://github.com/security)
+
+- 
+            [Status](https://www.githubstatus.com/)
+
+- 
+            [Community](https://github.community/)
+
+- 
+            [Docs](https://docs.github.com/)
+
+- 
+            [Contact](https://support.github.com?tags=dotcom-footer)
+
+- 
+
+
+       Manage cookies
+
+
+
+- 
+
+
+      Do not share my personal information
+
+
+
+[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+[Security](https://github.com/security)
+[Status](https://www.githubstatus.com/)
+[Community](https://github.community/)
+[Docs](https://docs.github.com/)
+[Contact](https://support.github.com?tags=dotcom-footer)

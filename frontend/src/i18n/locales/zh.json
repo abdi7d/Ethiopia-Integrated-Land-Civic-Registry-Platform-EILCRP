@@ -1,0 +1,32 @@
+{
+  "common": {
+    "welcome": "欢迎来到加兰分城",
+    "home": "首页",
+    "about": "关于",
+    "administration": "领导层",
+    "sectors": "行政部门",
+    "eServices": "电子服务",
+    "news": "新闻",
+    "tourism": "旅游",
+    "investment": "投资",
+    "contact": "联系",
+    "woredas": "区",
+    "services": "服务",
+    "search": "Search...",
+    "login": "Login",
+    "register": "Register",
+    "startService": "Start a Service",
+    "readMore": "Read More",
+    "seeAll": "See All",
+    "latestAnnouncements": "Latest Announcements",
+    "quickAccess": "Quick Access",
+    "mayorMessage": "Mayor's Message",
+    "visionMission": "Vision & Mission"
+  },
+  "hero": {
+    "title": "Smart Living, Better Future",
+    "subtitle": "Discover the digital gateway to Galan Subcity. Access government services, explore our culture, and grow with us.",
+    "cta_primary": "Get Started",
+    "cta_secondary": "Explore Subcity"
+  }
+}

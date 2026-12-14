@@ -1,0 +1,32 @@
+{
+  "common": {
+    "welcome": "Baga Gara Magaalaa Galaan Nagaan Dhuftan",
+    "home": "Mana",
+    "about": "Waa'ee",
+    "administration": "Hoggansa",
+    "sectors": "Sektaroota Bulchiinsaa",
+    "eServices": "E-Tajaajila",
+    "news": "Oduu",
+    "tourism": "Turiizimii",
+    "investment": "Invastimantii",
+    "contact": "Quunnamtii",
+    "woredas": "Aanaalee",
+    "services": "Tajaajiloota",
+    "search": "Barbaadi...",
+    "login": "Seeni",
+    "register": "Galmaa'i",
+    "startService": "Tajaajila Hali",
+    "readMore": "Dabalata Dubbisi",
+    "seeAll": "Hunda Ilaali",
+    "latestAnnouncements": "Beeksisa Haaraa",
+    "quickAccess": "Dhaqqabama Saffisaa",
+    "mayorMessage": "Ergaa Kantiibaa",
+    "visionMission": "Mul'ata fi Ergaa"
+  },
+  "hero": {
+    "title": "Jireenya Bilchaataa, Boru Wayyaa",
+    "subtitle": "Karaa dijitaalaa Magaalaa Galaan bira gahaa. Tajaajila mootummaa argadhaa, aadaa keenya qoradhaa, nu waliin gudaadhaa.",
+    "cta_primary": "Eegali",
+    "cta_secondary": "Magaalaa Ilaali"
+  }
+}

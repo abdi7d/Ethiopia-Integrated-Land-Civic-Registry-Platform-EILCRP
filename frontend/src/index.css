@@ -1,0 +1,170 @@
+:root {
+  --color-app-dark: #003049;
+  --color-app-muted: #669BBC;
+  --color-app-light: #FDF0D5;
+  --color-app-accent: #C1121F;
+  --color-app-accent-dark: #780000;
+  --color-app-success: #059669;
+  --color-app-success-hover: #047857;
+  --color-app-surface: #ffffff;
+
+  /* Global Dynamic Typography Tokens — Lexend & Clean Geometric Mono */
+  --font-sans: 'Lexend', 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'Lexend', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* Reset the Vite starter template defaults — Tailwind handles everything */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+  color: var(--color-app-dark);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  background-color: #ffffff !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  text-align: left;
+  color: var(--color-app-dark);
+  font-family: var(--font-sans);
+  background-color: #ffffff !important;
+}
+
+/* Sleek, ultra-crisp weight calibration for Lexend */
+.font-black {
+  font-weight: 650 !important;
+}
+
+.font-extrabold {
+  font-weight: 600 !important;
+}
+
+.font-bold {
+  font-weight: 550 !important;
+}
+
+.font-semibold {
+  font-weight: 450 !important;
+}
+
+.font-medium {
+  font-weight: 400 !important;
+}
+
+/* Universal font inheritance for form controls while preserving all text color utility classes */
+button, input, select, textarea, optgroup {
+  font-family: inherit;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════ */
+/* ── GEDA ODAA TREE DYNAMIC TOP-TO-BOTTOM VECTOR SKETCH ANIMATIONS ───────── */
+/* ═══════════════════════════════════════════════════════════════════════════ */
+
+@keyframes odaaSketchLeft {
+  0% {
+    stroke-dashoffset: 400;
+    opacity: 0.2;
+  }
+  15% {
+    opacity: 1;
+  }
+  65% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  85% {
+    stroke-dashoffset: 0;
+    opacity: 0.85;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.2;
+  }
+}
+
+@keyframes odaaSketchRight {
+  0% {
+    stroke-dashoffset: 400;
+    opacity: 0.2;
+  }
+  15% {
+    opacity: 1;
+  }
+  65% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  85% {
+    stroke-dashoffset: 0;
+    opacity: 0.85;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.2;
+  }
+}
+
+@keyframes odaaBloom {
+  0%, 45% {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  68% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  85% {
+    opacity: 1;
+    transform: scale(1.005);
+  }
+  100% {
+    opacity: 0.1;
+    transform: scale(0.98);
+  }
+}
+
+@keyframes odaaBasePulse {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scaleX(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.animate-odaa-sketch-left {
+  stroke-dasharray: 400;
+  stroke-dashoffset: 400;
+  animation: odaaSketchLeft 2.4s cubic-bezier(0.35, 0, 0.25, 1) infinite;
+}
+
+.animate-odaa-sketch-right {
+  stroke-dasharray: 400;
+  stroke-dashoffset: 400;
+  animation: odaaSketchRight 2.4s cubic-bezier(0.35, 0, 0.25, 1) infinite;
+}
+
+.animate-odaa-bloom {
+  animation: odaaBloom 2.4s ease-in-out infinite;
+}
+
+.animate-odaa-base-pulse {
+  transform-origin: center;
+  animation: odaaBasePulse 2.4s ease-in-out infinite;
+}
+
